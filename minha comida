@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Minha Comida Preferida</title>
+</head>
+<body>
+<h1>Salpicão</h1>
+<h2>Essa comida é muito boa é uma mistura de frango desfiado com um pure de batata e outros ingrdientes</h2>
+<p> Na receita vai frango, batata, maionese, milho, sal, batata palha, e queijo, se preferir pode por ingredientes adicionais do seu gosto
+    é um prato que geralmente é servidos em datas comemorativas. ex: natal.
+</p>
+
+<img src="ana/" alt="Imagem do alimento">
+</body>
+</html>
